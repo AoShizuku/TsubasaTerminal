@@ -36,4 +36,4 @@
       保留审批状态与最后一张屏幕快照，在用户轮边界执行并在 UI 明示——
       不做每轮滚动瘦身，那会让 prompt cache 每轮失效
 - [ ] 终端内转录单元勾选（xterm decoration，OSC 133 锚定），替代 Agent 面板的 picker
-- [ ] macOS / Linux 支持（当前 CLI 通道依赖 Windows 命名管道）
+- [ ] [跨平台实施清单](cross-platform-plan.md)：Linux 与 Windows 同级支持开发、运行和测试；macOS 尽力支持。
